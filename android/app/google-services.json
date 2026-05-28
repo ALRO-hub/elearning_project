@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547875091371",
+    "project_id": "e-learning-official",
+    "storage_bucket": "e-learning-official.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547875091371:android:92e47fb5370e73d35a18ee",
+        "android_client_info": {
+          "package_name": "com.example.elearning_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz_ALNmffTdLQqsS0G50l_Gp2dUqPUR7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
